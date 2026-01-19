@@ -1,0 +1,10 @@
+def double(x) {
+  return x + x;
+}
+
+def main() {
+  let a = 7;
+  let b = double(a);
+  puti(b);
+  puts("\n");
+}

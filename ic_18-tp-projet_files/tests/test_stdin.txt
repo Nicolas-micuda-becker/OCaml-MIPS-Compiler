@@ -1,0 +1,7 @@
+def main() {
+  let x = geti();
+  puts("\n");
+  let y = x + x;
+  puti(y);
+  puts("\n");
+}

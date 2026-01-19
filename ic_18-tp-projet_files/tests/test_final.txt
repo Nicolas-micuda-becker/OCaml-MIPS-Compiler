@@ -1,0 +1,31 @@
+def somme(a, b, c) {
+  return a + b + c;
+}
+
+def produit(x, y) {
+  return x * y;
+}
+
+def main() {
+  let a = 5;
+  let b = 3;
+  let c = 7;
+  
+  puts("Somme(5,3,7) = ");
+  let s = somme(a, b, c);
+  puti(s);
+  puts("\n");
+  
+  puts("Produit(5,3) = ");
+  let p = produit(a, b);
+  puti(p);
+  puts("\n");
+  
+  puts("Entrez un nombre: ");
+  let x = geti();
+  puts("\n");
+  puts("Double = ");
+  let double_x = x + x;
+  puti(double_x);
+  puts("\n");
+}

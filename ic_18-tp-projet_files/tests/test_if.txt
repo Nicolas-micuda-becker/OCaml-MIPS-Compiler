@@ -1,0 +1,13 @@
+def test(x) {
+  if (x) {
+    return 42;
+  } else {
+    return 0;
+  }
+}
+
+def main() {
+  let a = test(1);
+  puti(a);
+  puts("\n");
+}

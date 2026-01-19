@@ -1,0 +1,8 @@
+def main() {
+  let n = 3;
+  while (n) {
+    puti(n);
+    n = n - 1;
+  }
+  puts("\n");
+}

@@ -1,0 +1,9 @@
+def myadd(a, b) {
+  return a + b;
+}
+
+def main() {
+  let x = myadd(3, 5);
+  puti(x);
+  puts("\n");
+}

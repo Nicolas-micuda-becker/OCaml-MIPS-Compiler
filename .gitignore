@@ -1,0 +1,36 @@
+# OCaml
+*.cmo
+*.cmi
+*.cma
+*.cmx
+*.cmxa
+*.o
+*.a
+*.so
+*.annot
+*.spot
+*.spit
+.merlin
+_build/
+*.native
+*.byte
+
+# Dune
+_opam/
+*.install
+
+# MIPS generated files
+*.s
+!ic_18-tp-projet_files/tests/*.s
+!cours*/**.s
+
+# Editors
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test outputs
+*.log
+*.out
